@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "order-tracking",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "heading": "Track your order",
+        "subheading": "<p>Enter your order number and the email or phone number used at checkout.</p>"
+      }
+    }
+  },
+  "order": ["main"]
+}

@@ -1,0 +1,17 @@
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+.vercel/
+
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

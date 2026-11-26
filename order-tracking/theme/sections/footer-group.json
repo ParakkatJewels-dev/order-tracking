@@ -1,0 +1,97 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "40c536f7-c3f8-421c-a60d-a50c0dd1d64b": {
+      "type": "newsletter",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-1",
+        "separate_section_with_border": false,
+        "image_size": "auto",
+        "subheading": "",
+        "title": "KNOW MORE ABOUT PARAKKAT",
+        "content": "<p>Subscribe for exclusive offer and updates!</p>",
+        "button_text": "Subscribe",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "7d7d890c-252b-48e7-a947-5965a104ed4f": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "orders_links": {
+          "type": "links",
+          "settings": {
+            "menu": "orders-help",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "4833f601-166c-4454-b822-5ec100b936bb": {
+          "type": "links",
+          "settings": {
+            "menu": "policy",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "f0773146-bce7-49f8-ad81-4d9eefe809df": {
+          "type": "links",
+          "settings": {
+            "menu": "help",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
+        "text": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "About",
+            "content": "<p>Use this text area to tell your customers about your brand and vision. You can change it in the theme editor.</p>",
+            "enable_follow_on_shop": true
+          }
+        }
+      },
+      "block_order": [
+        "7d7d890c-252b-48e7-a947-5965a104ed4f",
+        "orders_links",
+        "4833f601-166c-4454-b822-5ec100b936bb",
+        "f0773146-bce7-49f8-ad81-4d9eefe809df",
+        "text"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "show_social_media": true,
+        "show_payment_icons": true,
+        "show_country_selector": true,
+        "show_country_name": true,
+        "show_country_flag": true,
+        "show_locale_selector": true
+      }
+    }
+  },
+  "order": [
+    "40c536f7-c3f8-421c-a60d-a50c0dd1d64b",
+    "footer"
+  ]
+}
